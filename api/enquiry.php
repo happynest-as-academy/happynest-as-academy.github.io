@@ -18,7 +18,7 @@ header('X-Content-Type-Options: nosniff');
 
 /* ----------------------------- Configuration ----------------------------- */
 
-const RECIPIENT_EMAIL = 'sureshbabu.sokkamohan@gmail.com';
+const RECIPIENT_EMAIL = 'happynest.as.academy@gmail.com';
 const ACADEMY_NAME    = 'HappyNest After School Academy';
 
 /* ------------------------------ HTTP checks ------------------------------ */
