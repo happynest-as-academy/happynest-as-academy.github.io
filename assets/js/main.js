@@ -97,7 +97,7 @@ const modalMarkup = `
     <p class="modal-intro">Share a few details and the academy will receive your request by email.</p>
 
     <!-- Quick enquiry uses the same PHP endpoint as the Contact page. -->
-    <form class="quick-enquiry ajax-enquiry-form" action="api/enquiry.php" method="post">
+    <form class="quick-enquiry ajax-enquiry-form" action="https://happynest.markbusinesssolutions.com/api/enquiry.php" method="post">
       <input type="hidden" name="request_type" value="Quick Enquiry">
       <input type="hidden" name="source_page" value="Quick Enquiry Popup">
       <input type="hidden" name="form_started" value="">
