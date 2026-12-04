@@ -1,0 +1,31 @@
+name: Generate Sitemap
+
+on:
+  push:
+    branches:
+      - main # Change to 'master' if that is your default branch
+
+permissions:
+  contents: write # Required so the workflow can commit the sitemap back to your repo
+
+jobs:
+  build-sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate sitemap
+        uses: guimauvedigital/generate-sitemap@v1
+        with:
+          base_url: "https://happynest-as-academy.github.io" # Replace with your live URL (no trailing slash)
+          input_dir: "." # Folder containing your .html/.md files (default is root '.')
+          output_path: "sitemap.xml" # Where to save the file
+
+      - name: Commit and push sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          git commit -m "Update sitemap.xml" || exit 0
+          git push
