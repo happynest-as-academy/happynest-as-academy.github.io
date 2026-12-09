@@ -1,0 +1,15 @@
+{
+  "name": "HappyNest After School Academy",
+  "short_name": "HappyNest",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#172b49",
+  "icons": [
+    {
+      "src": "/assets/happynest-logo.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}
