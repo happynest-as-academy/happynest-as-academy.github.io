@@ -64,7 +64,7 @@ function showPrompt() {
     try {
       // This call is intentionally inside the user's click handler.
       const permission = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
-      if (permission !== 'granted') throw new Error(permission === 'denied' ? 'Notifications are blocked. Change this site's permission in browser settings.' : 'Permission was not granted. You can enable it later.');
+      if (permission !== 'granted') throw new Error(permission === 'denied' ? 'Notifications are blocked. Change this site\'s permission in browser settings.' : 'Permission was not granted. You can enable it later.');
       await registerDevice();
       status.textContent = 'This device is now registered. Thank you!';
       allow.textContent = 'Notifications enabled';
