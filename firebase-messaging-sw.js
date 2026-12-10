@@ -29,3 +29,23 @@ self.addEventListener('notificationclick', (event) => {
     return clients.openWindow(target);
   }));
 });
+
+
+// HappyNest PWA offline shell. This worker also handles Firebase Messaging.
+const HAPPYNEST_CACHE = 'happynest-shell-v2';
+const HAPPYNEST_SHELL = ['./','./index.html','./about.html','./courses.html','./resources.html','./updates.html','./events-gallery.html','./contact.html','./styles.css','./script.js','./events-gallery.js','./site.webmanifest','./assets/happynest-logo.webp','./assets/pwa-icon-192.png','./assets/pwa-icon-512.png'];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(HAPPYNEST_CACHE).then(cache => cache.addAll(HAPPYNEST_SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('happynest-shell-') && key !== HAPPYNEST_CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  if (request.mode === 'navigate') {
+    event.respondWith(fetch(request).then(response => { const copy=response.clone(); caches.open(HAPPYNEST_CACHE).then(cache=>cache.put(request,copy)); return response; }).catch(() => caches.match(request).then(cached=>cached || caches.match('./index.html'))));
+    return;
+  }
+  event.respondWith(caches.match(request).then(cached => cached || fetch(request).then(response => { if(response.ok){const copy=response.clone();caches.open(HAPPYNEST_CACHE).then(cache=>cache.put(request,copy));} return response; })));
+});

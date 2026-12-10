@@ -1,0 +1,16 @@
+HAPPYNEST EVENTS & GALLERY – EVENT-SPECIFIC IMAGE SETUP
+
+Replace these two files in your existing website repository:
+- events-gallery.html
+- events-gallery.js
+
+Each of the 14 event tiles now has its own data-gallery attribute with three unique image paths. The path pattern is:
+assets/events/event-01-01.jpg
+assets/events/event-01-02.jpg
+assets/events/event-01-03.jpg
+
+For event 02 use event-02-01.jpg through event-02-03.jpg, and so on through event-14. Create the assets/events/ folder in your repository and upload at least three photos per event (42 photos total). JPG files are expected; if you prefer PNG/WebP, change the paths in that tile's data-gallery attribute accordingly.
+
+The existing tile thumbnail is used only as a temporary fallback when an event-specific photo has not yet been uploaded. It is never added to another event's gallery. The viewer shows only the selected event's own three (or more) configured images.
+
+To add more than three photos to an event, append another | separated path to that tile's data-gallery attribute.

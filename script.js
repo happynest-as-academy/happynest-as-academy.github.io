@@ -1,5 +1,6 @@
 
 (() => {
+ if ('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('./firebase-messaging-sw.js').catch(err=>console.warn('PWA service worker registration failed',err)));
  const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('.nav');
  if(toggle&&nav) toggle.addEventListener('click',()=>{const open=nav.classList.toggle('show');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});
  document.querySelectorAll('[data-course-toggle]').forEach(btn=>btn.addEventListener('click',()=>{const panel=document.getElementById(btn.dataset.courseToggle);const open=panel.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Hide course details −':'Explore syllabus & topics +'}));

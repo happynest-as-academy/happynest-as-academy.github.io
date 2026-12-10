@@ -64,7 +64,7 @@ $('publish-promo').onclick = async () => {
     await setDoc(doc(db, 'siteContent', 'homepagePromotion'), {
       title: $('promo-title').value.trim(), imageUrl, imageAlt: $('promo-alt').value.trim(),
       buttonText: $('promo-button').value.trim(), buttonUrl: $('promo-url').value.trim(),
-      startAt: start, endAt: end, active: $('promo-active').checked,
+      startAt: start, endAt: end, displayFrequency: $('promo-frequency').value, active: $('promo-active').checked,
       updatedAt: serverTimestamp(), updatedBy: auth.currentUser.email
     });
     say('promo-status', 'Promotion published. Confirm the flyer image has been committed to GitHub at the URL above.'); await loadPromo();
@@ -76,6 +76,6 @@ async function loadPromo() {
   if (!snap.exists()) { $('current-promo').textContent = 'No promotion has been created yet.'; return; }
   const p = snap.data(); $('current-promo').textContent = (p.active ? 'Promotion marked active: ' : 'Promotion disabled: ') + (p.title || 'Untitled') + ' · ' + (p.imageUrl || 'No image URL');
   $('promo-image-url').value = p.imageUrl || ''; $('promo-title').value = p.title || ''; $('promo-alt').value = p.imageAlt || '';
-  $('promo-button').value = p.buttonText || ''; $('promo-url').value = p.buttonUrl || ''; $('promo-active').checked = !!p.active;
+  $('promo-button').value = p.buttonText || ''; $('promo-url').value = p.buttonUrl || ''; $('promo-frequency').value = p.displayFrequency === 'hourly' ? 'hourly' : 'daily'; $('promo-active').checked = !!p.active;
   if (p.imageUrl) { $('promo-preview-img').src = p.imageUrl; $('promo-preview').hidden = false; }
 }
