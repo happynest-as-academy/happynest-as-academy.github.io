@@ -29,3 +29,7 @@ A responsive, multi-page static website built with plain HTML, CSS and JavaScrip
 - The enquiry form is intentionally serverless: it validates the fields and opens WhatsApp with a prefilled message. It does not store or email submissions.
 - Replace or add Google Search Console verification only with the exact token supplied in your account.
 - Google indexing is not guaranteed; sitemap submission and structured data help discovery but do not guarantee ranking.
+
+
+## No Firebase Storage
+Homepage flyer images are static files committed to `assets/promotions/` in the GitHub Pages repository. Firestore stores only the image URL and promotion settings. See `README-FCM-SETUP.md`.
