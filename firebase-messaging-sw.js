@@ -2,11 +2,13 @@
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js');
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-messaging-compat.js');
 firebase.initializeApp({
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCGGJMgO5FXPcHzT_wyXSV3ajvkg2eSBDU",
+  authDomain: "happynest-as-academy.firebaseapp.com",
+  projectId: "happynest-as-academy",
+  storageBucket: "happynest-as-academy.firebasestorage.app",
+  messagingSenderId: "1023689185841",
+  appId: "1:1023689185841:web:702434c1ca721d1c99d310",
+  measurementId: "G-41HETGE21T"
 });
 const messaging = firebase.messaging();
 messaging.onBackgroundMessage((payload) => {

@@ -1,19 +1,18 @@
 rules_version = '2';
 service cloud.firestore {
- match /databases/{database}/documents {
-  function signedIn(){ return request.auth != null; }
-  function isAdmin(){ return signedIn() && request.auth.token.email in ["happynest.as.academy@gmail.com"]; }
-  match /deviceRegistrations/{uid} {
-   allow create, update: if signedIn() && request.auth.uid == uid
-     && request.resource.data.uid == uid
-     && request.resource.data.phoneNumber == request.auth.token.phone_number
-     && request.resource.data.fcmToken is string;
-   allow read, delete: if isAdmin();
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email in ['happynest.as.academy@gmail.com'];
+    }
+    match /notificationDrafts/{draftId} {
+      allow read, create: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
+    match /siteContent/{documentId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    // No device registration collection: no phone numbers or FCM tokens are stored in Firestore.
   }
-  match /siteContent/{document} {
-   allow read: if document == "homepagePromotion";
-   allow write: if isAdmin();
-  }
-  match /notificationDrafts/{draft} { allow read, write: if isAdmin(); }
- }
 }
