@@ -14,8 +14,10 @@ if (mount) {
     const version = promo?.updatedAt?.toMillis?.() ?? promo?.startAt?.toMillis?.() ?? 'default';
     return STORAGE_KEY_PREFIX + version;
   };
-  const wasShownRecently = (frequency, storageKey) => {
-    const interval = frequency === 'hourly' ? 60 * 60 * 1000 : 24 * 60 * 60 * 1000;
+  const wasShownRecently = (frequencyHours, storageKey) => {
+    const safeHours = Number.isFinite(Number(frequencyHours)) && Number(frequencyHours) > 0
+      ? Math.min(Number(frequencyHours), 8760) : 24;
+    const interval = safeHours * 60 * 60 * 1000;
     const lastShown = Number(localStorage.getItem(storageKey) || 0);
     return Date.now() - lastShown < interval;
   };
@@ -32,7 +34,7 @@ if (mount) {
 
     // The display interval is remembered on this browser/device, not in a server cookie.
     const storageKey = storageKeyFor(p);
-    if (wasShownRecently(p.displayFrequency, storageKey)) return;
+    if (wasShownRecently(p.displayFrequencyHours ?? (p.displayFrequency === 'hourly' ? 1 : 24), storageKey)) return;
     if (mount.querySelector('.hn-promo-backdrop')) return;
 
     localStorage.setItem(storageKey, String(now));

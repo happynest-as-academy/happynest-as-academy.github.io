@@ -32,8 +32,8 @@ self.addEventListener('notificationclick', (event) => {
 
 
 // HappyNest PWA offline shell. This worker also handles Firebase Messaging.
-const HAPPYNEST_CACHE = 'happynest-shell-v2';
-const HAPPYNEST_SHELL = ['./','./index.html','./about.html','./courses.html','./resources.html','./updates.html','./events-gallery.html','./contact.html','./styles.css','./script.js','./events-gallery.js','./site.webmanifest','./assets/happynest-logo.webp','./assets/pwa-icon-192.png','./assets/pwa-icon-512.png'];
+const HAPPYNEST_CACHE = 'happynest-shell-v3';
+const HAPPYNEST_SHELL = ['./','./index.html','./about.html','./courses.html','./resources.html','./events-gallery.html','./contact.html','./styles.css','./script.js','./events-gallery.js','./promo.js','./site.webmanifest','./assets/happynest-logo.webp','./assets/pwa-icon-192.png','./assets/pwa-icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(HAPPYNEST_CACHE).then(cache => cache.addAll(HAPPYNEST_SHELL)).then(() => self.skipWaiting()));
 });

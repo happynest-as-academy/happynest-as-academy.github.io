@@ -1,0 +1,22 @@
+HappyNest website update — December 2026
+
+Files in this patch replace files with the same names in the existing GitHub Pages repository.
+
+Included changes
+1. Homepage promotion frequency is now an administrator-entered number of hours (0.1 to 8760). Existing promotions saved with the older hourly/daily setting continue to work as 1 or 24 hours. The timer remains per visitor browser/device using localStorage. A newly published/updated promotion gets a fresh interval.
+2. News and Events & Gallery are combined on events-gallery.html under the title “News & Gallery”. The four existing news cards and all 14 event tiles are retained. The old updates.html URL now redirects to the merged page for old bookmarks. Navigation/footer/mobile quick links point to the merged page.
+3. The gallery is arranged as two rows. Each event retains its own three-image-or-more list and its own lightbox navigation; it does not mix photos between events. Missing event-specific files temporarily fall back to that tile's own cover image.
+4. Responsive layout overrides prevent page-level horizontal overflow, align the header/footer, and make the mobile quick navigation a compact two-row grid.
+5. PWA offline shell cache was versioned to v3 and now caches the merged News & Gallery page and promotion script. Firebase Messaging setup and push registration are retained.
+
+Deploy
+- Extract this patch into the root of the existing GitHub Pages repository and overwrite the matching files.
+- Commit and push the changes.
+- For a promotion image, continue committing the actual JPG/PNG/WebP under assets/promotions/ before publishing its relative path in Admin.
+- In Admin > Homepage promotion flyer, enter the repeat interval in hours (for example, 6) and publish.
+- After deployment, refresh the site once. If the old PWA shell remains, close installed app/browser tabs and reopen so the service worker activates the v3 cache.
+
+Validation performed
+- JavaScript syntax checks passed for admin.js, promo.js and events-gallery.js.
+- Static checks confirmed 14 event tiles, 14 separate gallery path sets, four news cards and no remaining navigation links to updates.html.
+- This was not a live browser/device test. Verify actual layout on desktop and mobile after GitHub Pages deployment. Confirm FCM and Firestore access in the live Firebase project.

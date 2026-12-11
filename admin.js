@@ -58,13 +58,15 @@ $('publish-promo').onclick = async () => {
     if (/^data:|^blob:/i.test(imageUrl)) throw new Error('Temporary/local image URLs cannot be published. Commit the flyer to GitHub Pages first.');
     if (/^https?:\/\//i.test(imageUrl)) { const u = new URL(imageUrl); if (u.protocol !== 'https:') throw new Error('Use HTTPS for external flyer URLs.'); }
     else if (!/^(\/)?assets\/[a-zA-Z0-9_./-]+$/.test(imageUrl)) throw new Error('Use a site-relative path under assets/, e.g. assets/promotions/admissions.jpg.');
+    const frequencyHours = Number($('promo-frequency').value);
+    if (!Number.isFinite(frequencyHours) || frequencyHours <= 0 || frequencyHours > 8760) throw new Error('Enter a valid interval greater than 0 and no more than 8760 hours.');
     const start = $('promo-start').value ? new Date($('promo-start').value) : new Date(0);
     const end = $('promo-end').value ? new Date($('promo-end').value) : new Date('2999-12-31T23:59:59');
     if (end <= start) throw new Error('End date must be after start date.');
     await setDoc(doc(db, 'siteContent', 'homepagePromotion'), {
       title: $('promo-title').value.trim(), imageUrl, imageAlt: $('promo-alt').value.trim(),
       buttonText: $('promo-button').value.trim(), buttonUrl: $('promo-url').value.trim(),
-      startAt: start, endAt: end, displayFrequency: $('promo-frequency').value, active: $('promo-active').checked,
+      startAt: start, endAt: end, displayFrequencyHours: frequencyHours, active: $('promo-active').checked,
       updatedAt: serverTimestamp(), updatedBy: auth.currentUser.email
     });
     say('promo-status', 'Promotion published. Confirm the flyer image has been committed to GitHub at the URL above.'); await loadPromo();
@@ -76,6 +78,6 @@ async function loadPromo() {
   if (!snap.exists()) { $('current-promo').textContent = 'No promotion has been created yet.'; return; }
   const p = snap.data(); $('current-promo').textContent = (p.active ? 'Promotion marked active: ' : 'Promotion disabled: ') + (p.title || 'Untitled') + ' · ' + (p.imageUrl || 'No image URL');
   $('promo-image-url').value = p.imageUrl || ''; $('promo-title').value = p.title || ''; $('promo-alt').value = p.imageAlt || '';
-  $('promo-button').value = p.buttonText || ''; $('promo-url').value = p.buttonUrl || ''; $('promo-frequency').value = p.displayFrequency === 'hourly' ? 'hourly' : 'daily'; $('promo-active').checked = !!p.active;
+  $('promo-button').value = p.buttonText || ''; $('promo-url').value = p.buttonUrl || ''; $('promo-frequency').value = p.displayFrequencyHours ?? (p.displayFrequency === 'hourly' ? 1 : 24); $('promo-active').checked = !!p.active;
   if (p.imageUrl) { $('promo-preview-img').src = p.imageUrl; $('promo-preview').hidden = false; }
 }
