@@ -121,7 +121,7 @@ h1{color:var(--navy)}h1 em{color:var(--pink)}
 /* Navigation alignment and responsive single-line navigation */
 .header-inner{gap:clamp(10px,1.4vw,22px)}
 .brand{flex:0 0 auto;min-width:0;white-space:nowrap}
-.nav{flex:1 1 auto;min-width:0;justify-content:center;gap:clamp(9px,1.15vw,18px);white-space:nowrap}
+.nav{flex:1 1 auto;min-width:0;justify-content:center;gap:clamp(9px,2.15vw,18px);white-space:nowrap}
 .nav a{font-size:clamp(11px,.92vw,13px);white-space:nowrap}
 .header-cta{flex:0 0 auto;white-space:nowrap;padding-inline:17px}
 .footer-col .footer-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
@@ -227,3 +227,26 @@ img,svg,video,iframe{max-width:100%}
 .event-tile{scroll-snap-align:none}
 @media(max-width:760px){.events-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:14px}.event-tile-media{height:145px}.event-tile-content{padding:14px}.event-tile-content h2{font-size:17px}}
 @media(max-width:420px){.events-gallery-grid{grid-template-columns:1fr}.event-tile-media{height:180px}}
+
+
+/* Final sticky header and five-item mobile quick-navigation alignment */
+.site-header .brand img{height:55px;width:auto;max-width:110px;object-fit:contain;flex:0 0 auto}
+.site-header .brand-name{line-height:1.5;margin:0}
+.site-header .brand-tag{display:block;line-height:1.05;margin-top:1px}
+@media(max-width:760px){
+ .header-inner{height:76px;min-height:76px;gap:8px}
+ .site-header .brand img{height:55px;width:55px;max-width:55px;flex:0 0 55px}
+ .site-header .brand-name{line-height:1;margin:0}
+ .site-header .brand-tag{line-height:1.05;margin-top:0}
+ .nav{top:76px}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:0;position:fixed;z-index:40;left:0;right:0;bottom:0;width:100%;max-width:100%;overflow:hidden;white-space:normal;justify-content:initial;padding:6px 5px calc(6px + env(safe-area-inset-bottom));}
+ .mobile-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;width:100%;max-width:100%;flex:none;margin:0;padding:2px 1px;font-size:9px;line-height:1.15;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:clip}
+ .mobile-nav a span{display:block;font-size:18px;line-height:1.1}
+ .mobile-nav a.mobile-enquire{display:none!important}
+ body{padding-bottom:72px}
+ .site-footer{padding-bottom:24px}
+}
+@media(max-width:360px){
+ .mobile-nav a{font-size:8px}
+ .mobile-nav a span{font-size:16px}
+}
