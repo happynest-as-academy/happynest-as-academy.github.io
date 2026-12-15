@@ -18,7 +18,7 @@ jobs:
       - name: Generate sitemap
         uses: guimauvedigital/generate-sitemap@v1
         with:
-          base_url: "https://happynest-as-academy.github.io" # Replace with your live URL (no trailing slash)
+          base_url: "https://happynestafterschoolacademy.in" # Replace with your live URL (no trailing slash)
           input_dir: "." # Folder containing your .html/.md files (default is root '.')
           output_path: "sitemap.xml" # Where to save the file
 
