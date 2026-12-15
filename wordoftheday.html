@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K46LW64C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News &amp; Gallery | HappyNest Academy</title></head><body><p>News &amp; Gallery has moved. <a href="events-gallery.html">Open News &amp; Gallery</a>.</p>
+<div>
+<script>
+  fetch("/daily-word.json")
+    .then(res => res.json())
+    .then(todayWord => {
+      document.getElementById("wotd-hindi").textContent = todayWord.hindi;
+      document.getElementById("wotd-translit").textContent = `(${todayWord.translit})`;
+      document.getElementById("wotd-meaning").textContent = todayWord.meaning;
+      document.getElementById("wotd-example-hi").textContent = todayWord.exampleHi;
+      document.getElementById("wotd-example-en").textContent = todayWord.exampleEn;
+      document.getElementById("wotd-image").src = todayWord.image;
+    });
+</script>
+
+</div>
+</body></html>
