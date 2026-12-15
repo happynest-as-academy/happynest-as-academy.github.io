@@ -2,6 +2,10 @@ const fs = require("fs");
 
 async function generateDailyHindiWord() {
   const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) {
+    throw new Error("GEMINI_API_KEY is missing in GitHub Secrets.");
+  }
+
   const today = new Date().toISOString().split("T")[0];
 
   const prompt = `Generate one useful Hindi vocabulary word for learners (Date seed: ${today}). 
@@ -15,17 +19,21 @@ async function generateDailyHindiWord() {
     "imagePrompt": "Short 10-word visual description for a clean flat illustration, no text"
   }`;
 
-  const response = await fetch(
-    `https://googleapis.com{apiKey}`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { responseMimeType: "application/json" }
-      })
-    }
-  );
+  const url = `https://googleapis.com{apiKey}`;
+
+  const response = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: "application/json" }
+    })
+  });
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(`Gemini API failed (${response.status}): ${errorText}`);
+  }
 
   const data = await response.json();
   const wordData = JSON.parse(data.candidates[0].content.parts[0].text);
@@ -38,6 +46,7 @@ async function generateDailyHindiWord() {
   wordData.date = today;
 
   fs.writeFileSync("daily-word.json", JSON.stringify(wordData, null, 2));
+  console.log("Successfully generated:", wordData.hindi, "-", wordData.meaning);
 }
 
 generateDailyHindiWord();
