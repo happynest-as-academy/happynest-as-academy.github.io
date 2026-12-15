@@ -9,13 +9,13 @@ async function generateDailyHindiWord() {
   const today = new Date().toISOString().split("T")[0];
 
   const prompt =
-    "Generate one useful Hindi vocabulary word for learners (Date seed: " +
+    "Generate one useful Hindi vocabulary word suitable for CBSE school students and spoken Hindi learners (Date seed: " +
     today +
     "). Return ONLY valid JSON with these exact keys: " +
-    '{"hindi": "Devanagari word", "translit": "English transliteration", "meaning": "English meaning", "exampleHi": "Simple Hindi sentence using the word", "exampleEn": "Transliteration — English translation", "imagePrompt": "Short 10-word visual description for a clean flat illustration, no text"}';
+    '{"hindi": "Devanagari word", "translit": "English transliteration", "meaning": "English meaning", "exampleHi": "Simple everyday Hindi sentence using the word", "exampleEn": "Transliteration — English translation", "imagePrompt": "Short 10-word visual description for a warm educational flat illustration, no text"}';
 
   const geminiHost = "generativelanguage" + ".googleapis.com";
-  const geminiPath = "/v1beta/models/gemini-2.5-flash:generateContent";
+  const geminiPath = "/v1beta/models/gemini-3.5-flash-lite:generateContent";
   const endpoint = "https://" + geminiHost + geminiPath;
 
   const response = await fetch(endpoint, {
