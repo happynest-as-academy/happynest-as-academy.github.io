@@ -7,20 +7,69 @@
   gtag('js', new Date());
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>News &amp; Gallery | HappyNest Academy</title></head><body><p>News &amp; Gallery has moved. <a href="events-gallery.html">Open News &amp; Gallery</a>.</p>
-<div>
+<title>News &amp; Gallery | HappyNest Academy</title></head><body>
+
+<!-- HappyNest Daily Hindi Word Banner -->
+<section id="hindi-wotd-banner" style="max-width: 1120px; margin: 28px auto; padding: 28px 32px; border-radius: 18px; background: linear-gradient(135deg, #fffdf9 0%, #fff4e4 100%); border: 1px solid #f2dcc2; box-shadow: 0 10px 28px rgba(43, 45, 66, 0.06); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; font-family: inherit;">
+
+  <!-- Left Column: Word, Meaning & Example Sentence -->
+  <div style="flex: 1 1 360px;">
+    <div style="display: inline-flex; align-items: center; gap: 8px; background: #fff0db; color: #b85d19; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;">
+      <span>आज का शब्द • Word of the Day</span>
+    </div>
+
+    <h2 style="margin: 0 0 4px; font-size: 2.1rem; line-height: 1.2; color: #1f2937;">
+      <span id="wotd-hindi">सीखना</span>
+      <span id="wotd-translit" style="font-size: 1.2rem; font-weight: 500; color: #6b7280; margin-left: 6px;">(Seekhna)</span>
+    </h2>
+
+    <p id="wotd-meaning" style="margin: 0 0 16px; font-size: 1.1rem; font-weight: 600; color: #c2410c;">
+      To learn / acquire knowledge
+    </p>
+
+    <div style="background: #ffffff; padding: 14px 18px; border-radius: 12px; border-left: 4px solid #e07a2e; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+      <p id="wotd-example-hi" style="margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; color: #1f2937;">
+        रोज़ एक नया शब्द सीखना बहुत आसान है।
+      </p>
+      <p id="wotd-example-en" style="margin: 0; font-size: 0.92rem; color: #4b5563;">
+        Roz ek naya shabd seekhna bahut aasaan hai. — "Learning one new word every day is very easy."
+      </p>
+    </div>
+  </div>
+
+  <!-- Right Column: AI-Generated Visual -->
+  <div style="flex: 0 1 260px; margin: 0 auto;">
+    <img id="wotd-image" src="https://unsplash.com" alt="Daily Hindi Word Illustration" style="width: 100%; height: 210px; object-fit: cover; border-radius: 14px; border: 1px solid #f2dcc2; display: block;">
+  </div>
+
+</section>
+
 <script>
-  fetch("daily-word.json")
-    .then(res => res.json())
-    .then(todayWord => {
-      document.getElementById("wotd-hindi").textContent = todayWord.hindi;
-      document.getElementById("wotd-translit").textContent = `(${todayWord.translit})`;
-      document.getElementById("wotd-meaning").textContent = todayWord.meaning;
-      document.getElementById("wotd-example-hi").textContent = todayWord.exampleHi;
-      document.getElementById("wotd-example-en").textContent = todayWord.exampleEn;
-      document.getElementById("wotd-image").src = todayWord.image;
-    });
+  document.addEventListener("DOMContentLoaded", () => {
+    fetch("daily-word.json?t=" + new Date().toISOString().split("T")[0])
+      .then(res => {
+        if (!res.ok) throw new Error("Failed to load daily-word.json");
+        return res.json();
+      })
+      .then(todayWord => {
+        const setField = (id, value) => {
+          const el = document.getElementById(id);
+          if (el && value) el.textContent = value;
+        };
+
+        setField("wotd-hindi", todayWord.hindi);
+        setField("wotd-translit", `(${todayWord.translit})`);
+        setField("wotd-meaning", todayWord.meaning);
+        setField("wotd-example-hi", todayWord.exampleHi);
+        setField("wotd-example-en", todayWord.exampleEn);
+
+        const imgEl = document.getElementById("wotd-image");
+        if (imgEl && todayWord.image) {
+          imgEl.src = todayWord.image;
+        }
+      })
+      .catch(err => console.error("Word of the Day error:", err));
+  });
 </script>
 
-</div>
 </body></html>
