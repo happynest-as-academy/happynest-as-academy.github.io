@@ -10,7 +10,7 @@
 <title>News &amp; Gallery | HappyNest Academy</title></head><body><p>News &amp; Gallery has moved. <a href="events-gallery.html">Open News &amp; Gallery</a>.</p>
 <div>
 <script>
-  fetch("/daily-word.json")
+  fetch("daily-word.json")
     .then(res => res.json())
     .then(todayWord => {
       document.getElementById("wotd-hindi").textContent = todayWord.hindi;
