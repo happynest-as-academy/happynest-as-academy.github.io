@@ -14,13 +14,16 @@ async function generateDailyHindiWord() {
     "). Return ONLY valid JSON with these exact keys: " +
     '{"hindi": "Devanagari word", "translit": "English transliteration", "meaning": "English meaning", "exampleHi": "Simple Hindi sentence using the word", "exampleEn": "Transliteration — English translation", "imagePrompt": "Short 10-word visual description for a clean flat illustration, no text"}';
 
-  const endpoint =
-    "https://googleapis.com" +
-    apiKey;
+  const geminiHost = "generativelanguage" + ".googleapis.com";
+  const geminiPath = "/v1beta/models/gemini-2.5-flash:generateContent";
+  const endpoint = "https://" + geminiHost + geminiPath;
 
   const response = await fetch(endpoint, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: {
+      "Content-Type": "application/json",
+      "x-goog-api-key": apiKey
+    },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: { responseMimeType: "application/json" }
@@ -39,8 +42,11 @@ async function generateDailyHindiWord() {
     wordData.imagePrompt + ", warm minimalist vector illustration, clean background, no text"
   );
 
+  const imgHost = "image" + ".pollinations.ai";
   wordData.image =
-    "https://pollinations.ai" +
+    "https://" +
+    imgHost +
+    "/prompt/" +
     encodedPrompt +
     "?width=600&height=450&nologo=true";
   wordData.date = today;
