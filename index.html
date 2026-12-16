@@ -73,7 +73,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   const panel = document.getElementById('hero-wotd');
   if (!panel) return;
   try {
-    const response = await fetch('daily-word.json?date=' + new Date().toISOString().slice(0, 10), { cache: 'no-store' });
+    const refreshKey = Date.now().toString();
+    const dataUrl = new URL('daily-word.json', window.location.href);
+    dataUrl.searchParams.set('date', new Date().toISOString().slice(0, 10));
+    dataUrl.searchParams.set('refresh', refreshKey);
+    const response = await fetch(dataUrl.href, { cache: 'no-store', headers: { 'Cache-Control': 'no-cache' } });
     if (!response.ok) throw new Error('Daily word data is not available');
     const word = await response.json();
     const setText = (id, value) => {
@@ -87,8 +91,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     setText('hero-wotd-example-en', word.exampleEn);
     if (typeof word.image === 'string') {
       const imageUrl = new URL(word.image, window.location.href);
-      if (imageUrl.protocol === 'https:') {
-        //panel.style.backgroundImage = `linear-gradient(115deg,rgba(13,29,51,.90),rgba(13,29,51,.42)),url("${imageUrl.href.replace(/["\\\n\r]/g, '')}")`;
+      // A unique URL prevents browser and query-keyed service-worker caches from
+      // reusing yesterday's/previously uploaded artwork after the image is replaced.
+      imageUrl.searchParams.set('refresh', refreshKey);
+      if (imageUrl.protocol === 'https:' || imageUrl.protocol === 'http:') {
+      //  panel.style.backgroundImage = `linear-gradient(115deg,rgba(13,29,51,.90),rgba(13,29,51,.42)),url("${imageUrl.href.replace(/["\\\n\r]/g, '')}")`;
       }
     }
   } catch (error) {
