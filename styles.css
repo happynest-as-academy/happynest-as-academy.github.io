@@ -250,3 +250,16 @@ img,svg,video,iframe{max-width:100%}
  .mobile-nav a{font-size:8px}
  .mobile-nav a span{font-size:16px}
 }
+
+/* Homepage right-side Daily Hindi Word panel (left hero copy remains unchanged). */
+.hero-image.hero-wotd{min-height:480px;height:100%;border:7px solid #fff;border-radius:30px;box-shadow:0 18px 48px rgba(16,47,112,.15);background-size:cover;background-position:center;background-repeat:no-repeat;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(24px,4vw,42px);}
+.hero-wotd-content{position:relative;z-index:1;width:100%;max-width:520px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.18)}
+.hero-wotd-label{display:inline-flex;align-items:center;background:#f6cf75;color:#172b49;border-radius:999px;padding:7px 14px;font-size:11px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;text-shadow:none;margin-bottom:18px}
+.hero-wotd-content h2{font-family:'Noto Sans Devanagari',sans-serif;color:#fff;font-size:clamp(34px,4vw,52px);line-height:1.2;margin:0 0 2px;letter-spacing:0}
+.hero-wotd-translit{font-size:17px;font-weight:700;color:#ffe2a2;margin:0 0 5px}
+.hero-wotd-meaning{font-size:18px;font-weight:800;color:#fff;margin:0 0 18px}
+.hero-wotd-example{background:rgba(255,255,255,.94);border-left:4px solid #e6b956;border-radius:13px;padding:14px 17px;color:#25344a;text-shadow:none;backdrop-filter:blur(5px)}
+.hero-wotd-example p{margin:0;font-size:13px;line-height:1.55}
+.hero-wotd-example p:first-child{font-size:16px;font-weight:800;margin-bottom:5px;color:#172b49}
+@media(max-width:980px){.hero-image.hero-wotd{min-height:410px}}
+@media(max-width:760px){.hero-image.hero-wotd{min-height:340px;height:340px;border-width:5px;border-radius:24px;padding:22px}.hero-wotd-label{font-size:10px;margin-bottom:12px}.hero-wotd-content h2{font-size:36px}.hero-wotd-translit{font-size:15px}.hero-wotd-meaning{font-size:16px;margin-bottom:12px}.hero-wotd-example{padding:11px 13px}.hero-wotd-example p{font-size:11px}.hero-wotd-example p:first-child{font-size:14px}}
