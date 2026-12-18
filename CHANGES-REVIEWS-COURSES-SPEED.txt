@@ -1,0 +1,22 @@
+HappyNest update - reviews carousel, course pages, page speed
+
+1. CUSTOMER REVIEWS (index.html, reviews.js, reviews.json)
+   - The carousel reads reviews.json. Until it contains reviews, a "View reviews on Google" card is shown.
+   - Automatic fetch: add GitHub secrets GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID, then run
+     Actions > "Update Google reviews" (also runs weekly). Google's API returns at most 5 reviews; only 4-5 star ones are kept.
+   - Manual option: edit reviews.json:
+     {"rating":4.9,"total":20,"reviews":[{"author":"Name","rating":5,"text":"...","when":"a month ago","url":"https://..."}]}
+   - Only add reviews that really exist on your Google profile.
+
+2. COURSE PAGES: cbse-hindi-coaching.html, dbhps-exam-preparation.html, spoken-hindi.html
+   Built from the courses.html content; linked from the homepage cards and courses.html; added to sitemap.xml.
+   Fixed small typos in courses.html ("Phase2", "&amp Uttarardh", "&amp Transit").
+
+3. SPEED
+   - Google Fonts @import removed; Nunito, Fredoka and Noto Sans Devanagari are self-hosted in assets/fonts.
+   - Images: WebP + srcset for course/hero images (about 750 KB -> 19-80 KB), logo 45 KB -> 13 KB, width/height added,
+     homepage hero is now a real <img> with fetchpriority=high instead of a CSS background.
+   - Google Tag Manager loads after first interaction or 3.5 s after load. Firebase (promo popup, push prompt) and the
+     service worker start after first interaction or 10 s. firebase-client.css no longer blocks rendering.
+   - styles.css and script.js minified. Readable sources: src/styles.src.css, src/script.src.js, src/reviews.src.js.
+   - Service worker cache bumped to v4; JSON files are network-first. .htaccess added for Apache/PHP hosting.
