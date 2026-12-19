@@ -1,14 +1,15 @@
 {
-  "hindi": "चाक",
-  "translit": "chaak",
-  "meaning": "Chalk for writing on the board",
-  "exampleHi": "अध्यापक ने श्यामपट पर चाक से लिखा।",
-  "exampleEn": "Adhyapak ne shyampat par chaak se likha. — The teacher wrote on the blackboard with chalk.",
-  "imagePrompt": "A white piece of chalk on a green blackboard, flat illustration.",
-  "image": "https://image.pollinations.ai/prompt/A%20white%20piece%20of%20chalk%20on%20a%20green%20blackboard%2C%20flat%20illustration.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-18",
+  "hindi": "पानी",
+  "translit": "paani",
+  "meaning": "water",
+  "exampleHi": "मुझे पीने के लिए ठंडा पानी चाहिए।",
+  "exampleEn": "Mujhe peene ke liye thanda paani chahiye. — I want cold water to drink.",
+  "imagePrompt": "Warm educational flat illustration of a glass of fresh water",
+  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20glass%20of%20fresh%20water%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-19",
   "recent": [
     "परिश्रम",
-    "चाक"
+    "चाक",
+    "पानी"
   ]
 }
