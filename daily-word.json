@@ -1,15 +1,16 @@
 {
-  "hindi": "पानी",
-  "translit": "paani",
-  "meaning": "water",
-  "exampleHi": "मुझे पीने के लिए ठंडा पानी चाहिए।",
-  "exampleEn": "Mujhe peene ke liye thanda paani chahiye. — I want cold water to drink.",
-  "imagePrompt": "Warm educational flat illustration of a glass of fresh water",
-  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20glass%20of%20fresh%20water%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-19",
+  "hindi": "शाम",
+  "translit": "shaam",
+  "meaning": "Evening",
+  "exampleHi": "शाम को ठंडी हवा चल रही है।",
+  "exampleEn": "Shaam ko thandi hava chal rahi hai. — Cool wind is blowing in the evening.",
+  "imagePrompt": "Warm educational flat illustration of a peaceful evening sky with trees.",
+  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20peaceful%20evening%20sky%20with%20trees.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-20",
   "recent": [
     "परिश्रम",
     "चाक",
-    "पानी"
+    "पानी",
+    "शाम"
   ]
 }
