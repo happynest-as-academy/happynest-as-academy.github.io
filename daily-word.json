@@ -1,16 +1,17 @@
 {
-  "hindi": "शाम",
-  "translit": "shaam",
-  "meaning": "Evening",
-  "exampleHi": "शाम को ठंडी हवा चल रही है।",
-  "exampleEn": "Shaam ko thandi hava chal rahi hai. — Cool wind is blowing in the evening.",
-  "imagePrompt": "Warm educational flat illustration of a peaceful evening sky with trees.",
-  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20peaceful%20evening%20sky%20with%20trees.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-20",
+  "hindi": "कबूतर",
+  "translit": "kabootar",
+  "meaning": "pigeon",
+  "exampleHi": "छत पर एक सुंदर कबूतर बैठा है।",
+  "exampleEn": "Chhat par ek sundar kabootar baitha hai — A beautiful pigeon is sitting on the roof.",
+  "imagePrompt": "Warm educational flat illustration of a friendly grey pigeon sitting.",
+  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20friendly%20grey%20pigeon%20sitting.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-21",
   "recent": [
     "परिश्रम",
     "चाक",
     "पानी",
-    "शाम"
+    "शाम",
+    "कबूतर"
   ]
 }
