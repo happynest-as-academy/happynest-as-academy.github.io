@@ -972,7 +972,7 @@ h4 {
 }
 .brand-name {
   font-family: "Fredoka", sans-serif;
-  font-size: 20px;
+  font-size: 26px;
   color: var(--navy);
   letter-spacing: 1px;
   display: block;
@@ -1321,7 +1321,7 @@ h1 em {
     font-size: 18px
   }
   .brand-tag {
-    font-size: 9px
+    font-size: 12px
   }
   .nav {
     border-top: 3px solid #f7dbe8
@@ -1972,10 +1972,10 @@ iframe {
     flex-basis: 40px
   }
   .brand-name {
-    font-size: 14px
+    font-size: 18px
   }
   .brand-tag {
-    font-size: 7px
+    font-size: 10px
   }
   .mobile-nav a {
     font-size: 8px
