@@ -1,17 +1,18 @@
 {
-  "hindi": "कबूतर",
-  "translit": "kabootar",
-  "meaning": "pigeon",
-  "exampleHi": "छत पर एक सुंदर कबूतर बैठा है।",
-  "exampleEn": "Chhat par ek sundar kabootar baitha hai — A beautiful pigeon is sitting on the roof.",
-  "imagePrompt": "Warm educational flat illustration of a friendly grey pigeon sitting.",
-  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20friendly%20grey%20pigeon%20sitting.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-21",
+  "hindi": "तैरना",
+  "translit": "tairna",
+  "meaning": "To swim",
+  "exampleHi": "मुझे गर्मियों में नदी में तैरना बहुत पसंद है।",
+  "exampleEn": "Mujhe garmiyon mein nadi mein tairna bahut pasand hai — I really like swimming in the river during summers",
+  "imagePrompt": "A child happily swimming in a clear blue river, flat illustration",
+  "image": "https://image.pollinations.ai/prompt/A%20child%20happily%20swimming%20in%20a%20clear%20blue%20river%2C%20flat%20illustration%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-22",
   "recent": [
     "परिश्रम",
     "चाक",
     "पानी",
     "शाम",
-    "कबूतर"
+    "कबूतर",
+    "तैरना"
   ]
 }
