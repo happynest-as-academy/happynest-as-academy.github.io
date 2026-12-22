@@ -784,7 +784,7 @@ h1 em {
     height: 52px
   }
   .brand-name {
-    font-size: 15px
+    font-size: 18px
   }
   .menu-toggle {
     display: block
@@ -1476,7 +1476,7 @@ h1 em {
     width: 88px
   }
   .brand-name {
-    font-size: 16px
+    font-size: 18px
   }
   .nav {
     gap: 10px
@@ -1539,10 +1539,10 @@ h1 em {
     height: 48px
   }
   .brand-name {
-    font-size: 15px
+    font-size: 18px
   }
   .brand-tag {
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 1px
   }
   .header-cta {
@@ -1897,7 +1897,7 @@ iframe {
     flex: 0 0 46px
   }
   .brand-name {
-    font-size: 16px;
+    font-size: 18px;
     width: auto;
     line-height: 1
   }
@@ -1972,7 +1972,7 @@ iframe {
     flex-basis: 40px
   }
   .brand-name {
-    font-size: 18px
+    font-size: 16px
   }
   .brand-tag {
     font-size: 10px
