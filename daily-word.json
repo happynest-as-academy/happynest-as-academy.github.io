@@ -1,18 +1,19 @@
 {
-  "hindi": "तैरना",
-  "translit": "tairna",
-  "meaning": "To swim",
-  "exampleHi": "मुझे गर्मियों में नदी में तैरना बहुत पसंद है।",
-  "exampleEn": "Mujhe garmiyon mein nadi mein tairna bahut pasand hai — I really like swimming in the river during summers",
-  "imagePrompt": "A child happily swimming in a clear blue river, flat illustration",
-  "image": "https://image.pollinations.ai/prompt/A%20child%20happily%20swimming%20in%20a%20clear%20blue%20river%2C%20flat%20illustration%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-22",
+  "hindi": "हरा",
+  "translit": "hara",
+  "meaning": "green",
+  "exampleHi": "यह तोता बहुत सुंदर और हरा है।",
+  "exampleEn": "Yah tota bahut sundar aur hara hai. — This parrot is very beautiful and green.",
+  "imagePrompt": "A bright green parrot sitting peacefully on a tree branch.",
+  "image": "https://image.pollinations.ai/prompt/A%20bright%20green%20parrot%20sitting%20peacefully%20on%20a%20tree%20branch.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-23",
   "recent": [
     "परिश्रम",
     "चाक",
     "पानी",
     "शाम",
     "कबूतर",
-    "तैरना"
+    "तैरना",
+    "हरा"
   ]
 }
