@@ -1,12 +1,12 @@
 {
-  "hindi": "हरा",
-  "translit": "hara",
-  "meaning": "green",
-  "exampleHi": "यह तोता बहुत सुंदर और हरा है।",
-  "exampleEn": "Yah tota bahut sundar aur hara hai. — This parrot is very beautiful and green.",
-  "imagePrompt": "A bright green parrot sitting peacefully on a tree branch.",
-  "image": "https://image.pollinations.ai/prompt/A%20bright%20green%20parrot%20sitting%20peacefully%20on%20a%20tree%20branch.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-23",
+  "hindi": "आलसी",
+  "translit": "aalasi",
+  "meaning": "lazy",
+  "exampleHi": "राहुल बहुत आलसी लड़का है।",
+  "exampleEn": "Rahul bahut aalasi ladka hai — Rahul is a very lazy boy.",
+  "imagePrompt": "A sleepy cartoon boy yawning in bed with a blanket",
+  "image": "https://image.pollinations.ai/prompt/A%20sleepy%20cartoon%20boy%20yawning%20in%20bed%20with%20a%20blanket%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-24",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -14,6 +14,7 @@
     "शाम",
     "कबूतर",
     "तैरना",
-    "हरा"
+    "हरा",
+    "आलसी"
   ]
 }
