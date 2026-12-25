@@ -1,12 +1,12 @@
 {
-  "hindi": "आलसी",
-  "translit": "aalasi",
-  "meaning": "lazy",
-  "exampleHi": "राहुल बहुत आलसी लड़का है।",
-  "exampleEn": "Rahul bahut aalasi ladka hai — Rahul is a very lazy boy.",
-  "imagePrompt": "A sleepy cartoon boy yawning in bed with a blanket",
-  "image": "https://image.pollinations.ai/prompt/A%20sleepy%20cartoon%20boy%20yawning%20in%20bed%20with%20a%20blanket%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-24",
+  "hindi": "नक्शा",
+  "translit": "naksha",
+  "meaning": "map",
+  "exampleHi": "मुझे शहर का नक्शा देखना चाहिए।",
+  "exampleEn": "Mujhe shahar ka naksha dekhna chahiye. — I should look at the city map.",
+  "imagePrompt": "A child holding a paper map with a travel route.",
+  "image": "https://image.pollinations.ai/prompt/A%20child%20holding%20a%20paper%20map%20with%20a%20travel%20route.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-25",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -15,6 +15,7 @@
     "कबूतर",
     "तैरना",
     "हरा",
-    "आलसी"
+    "आलसी",
+    "नक्शा"
   ]
 }
