@@ -1,12 +1,12 @@
 {
-  "hindi": "नक्शा",
-  "translit": "naksha",
-  "meaning": "map",
-  "exampleHi": "मुझे शहर का नक्शा देखना चाहिए।",
-  "exampleEn": "Mujhe shahar ka naksha dekhna chahiye. — I should look at the city map.",
-  "imagePrompt": "A child holding a paper map with a travel route.",
-  "image": "https://image.pollinations.ai/prompt/A%20child%20holding%20a%20paper%20map%20with%20a%20travel%20route.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-25",
+  "hindi": "बस",
+  "translit": "bas",
+  "meaning": "Bus",
+  "exampleHi": "हम रोज़ सुबह बस से स्कूल जाते हैं।",
+  "exampleEn": "Hum roz subah bas se school jaate hain. — We go to school by bus every morning.",
+  "imagePrompt": "A yellow and green school bus on a sunny street.",
+  "image": "https://image.pollinations.ai/prompt/A%20yellow%20and%20green%20school%20bus%20on%20a%20sunny%20street.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-26",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -16,6 +16,7 @@
     "तैरना",
     "हरा",
     "आलसी",
-    "नक्शा"
+    "नक्शा",
+    "बस"
   ]
 }
