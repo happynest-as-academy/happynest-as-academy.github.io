@@ -1,12 +1,12 @@
 {
-  "hindi": "दिन",
-  "translit": "din",
-  "meaning": "day",
-  "exampleHi": "आज का दिन बहुत सुहाना है।",
-  "exampleEn": "Aaj ka din bahut suhana hai — Today is a very pleasant day.",
-  "imagePrompt": "Warm educational flat illustration of a bright sunny day with clouds",
-  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20a%20bright%20sunny%20day%20with%20clouds%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-29",
+  "hindi": "लड्डू",
+  "translit": "laddu",
+  "meaning": "Sweet ball used in festivals",
+  "exampleHi": "दीवाली पर हमने घर में बहुत सारे लड्डू बनाए।",
+  "exampleEn": "Diwali par hamne ghar me bahut sare laddu banaye — We made many laddus at home on Diwali.",
+  "imagePrompt": "Warm educational flat illustration of delicious yellow laddus in a bowl",
+  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20delicious%20yellow%20laddus%20in%20a%20bowl%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-30",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -20,6 +20,7 @@
     "बस",
     "संदूक",
     "टारगेट",
-    "दिन"
+    "दिन",
+    "लड्डू"
   ]
 }
