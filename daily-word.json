@@ -1,12 +1,12 @@
 {
-  "hindi": "लड्डू",
-  "translit": "laddu",
-  "meaning": "Sweet ball used in festivals",
-  "exampleHi": "दीवाली पर हमने घर में बहुत सारे लड्डू बनाए।",
-  "exampleEn": "Diwali par hamne ghar me bahut sare laddu banaye — We made many laddus at home on Diwali.",
-  "imagePrompt": "Warm educational flat illustration of delicious yellow laddus in a bowl",
-  "image": "https://image.pollinations.ai/prompt/Warm%20educational%20flat%20illustration%20of%20delicious%20yellow%20laddus%20in%20a%20bowl%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2026-12-30",
+  "hindi": "इच्छा",
+  "translit": "iccha",
+  "meaning": "Wish or desire",
+  "exampleHi": "मेरी इच्छा है कि मैं डॉक्टर बनूँ।",
+  "exampleEn": "Meri iccha hai ki main doctor banu. — It is my wish to become a doctor.",
+  "imagePrompt": "A child smiling and thinking about their bright future dream.",
+  "image": "https://image.pollinations.ai/prompt/A%20child%20smiling%20and%20thinking%20about%20their%20bright%20future%20dream.%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2026-12-31",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -21,6 +21,7 @@
     "संदूक",
     "टारगेट",
     "दिन",
-    "लड्डू"
+    "लड्डू",
+    "इच्छा"
   ]
 }
