@@ -1,12 +1,12 @@
 {
-  "hindi": "जरूरत",
-  "translit": "zarurat",
-  "meaning": "Need or necessity",
-  "exampleHi": "मुझे स्कूल में एक नई पेंसिल की जरूरत है।",
-  "exampleEn": "Mujhe school mein ek nayi pencil ki zarurat hai. — I need a new pencil at school.",
-  "imagePrompt": "Warm flat illustration of a school pencil on a desk",
-  "image": "https://image.pollinations.ai/prompt/Warm%20flat%20illustration%20of%20a%20school%20pencil%20on%20a%20desk%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
-  "date": "2027-01-01",
+  "hindi": "मसाला",
+  "translit": "masala",
+  "meaning": "spice or spice mix",
+  "exampleHi": "माँ ने सब्जी में गरम मसाला डाला।",
+  "exampleEn": "Maa ne sabzi mein garam masala dala. — Mother added garam masala to the vegetable.",
+  "imagePrompt": "A warm educational flat illustration of colorful Indian spices in bowls",
+  "image": "https://image.pollinations.ai/prompt/A%20warm%20educational%20flat%20illustration%20of%20colorful%20Indian%20spices%20in%20bowls%2C%20warm%20minimalist%20vector%20illustration%2C%20clean%20background%2C%20no%20text?width=600&height=450&nologo=true",
+  "date": "2027-01-02",
   "recent": [
     "परिश्रम",
     "चाक",
@@ -23,6 +23,7 @@
     "दिन",
     "लड्डू",
     "इच्छा",
-    "जरूरत"
+    "जरूरत",
+    "मसाला"
   ]
 }
